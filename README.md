@@ -1,213 +1,124 @@
 # 💗 MYNTRA VISION 360
-### THE ULTIMATE FASHION SALES & BUSINESS INTELLIGENCE EXPERIENCE
+### PREMIUM FASHION SALES & BUSINESS INTELLIGENCE DASHBOARD
 
 <p align="center">
 
-**WHERE FASHION MEETS DATA INTELLIGENCE**
+**FASHION • DATA • TECHNOLOGY • INSIGHTS**
 
 </p>
 
-![Power BI](https://img.shields.io/badge/POWER_BI-ANALYTICS-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Fashion Analytics](https://img.shields.io/badge/FASHION-ANALYTICS-FF4F9A?style=for-the-badge)
-![Project](https://img.shields.io/badge/PROJECT-ORIGINAL-171717?style=for-the-badge)
-![Status](https://img.shields.io/badge/STATUS-COMPLETED-E91E63?style=for-the-badge)
+<p align="center">
+
+![Power BI](https://img.shields.io/badge/POWER_BI-DASHBOARD-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Analytics](https://img.shields.io/badge/FASHION-ANALYTICS-FF4F9A?style=for-the-badge)
+![Project](https://img.shields.io/badge/PROJECT-ORIGINAL-111111?style=for-the-badge)
+
+</p>
 
 ---
 
-# ✦ 01 | WELCOME TO MYNTRA VISION 360
+## ✨ ABOUT THE PROJECT
 
-**MYNTRA VISION 360** is a fashion sales analytics and business intelligence project developed using Microsoft Power BI.
+MYNTRA VISION 360 is a Fashion Sales and Business Intelligence Dashboard developed using Microsoft Power BI.
 
-This project transforms fashion-related sales data into meaningful visual insights. It focuses on understanding sales performance, customer behavior, product trends, revenue, orders, and shopping preferences.
+This project transforms fashion sales data into meaningful business insights through interactive visualizations and analytical reporting.
 
-The dashboard presents business information through a professional and interactive reporting experience.
+## 🎯 PROJECT OBJECTIVES
 
----
-
-# ✦ 02 | DASHBOARD SHOWCASE
-
-### MAIN DASHBOARD PREVIEW
-
-![MYNTRA VISION 360 Dashboard](images/dashboard-page-1.png)
-
-*Main Power BI dashboard – Fashion Sales Analytics.*
-
----
-
-# ✦ 03 | PROJECT OVERVIEW
-
-| Project Details | Information |
-|---|---|
-| Project Name | MYNTRA VISION 360 |
-| Project Type | Power BI Dashboard |
-| Domain | Fashion & Retail Analytics |
-| Tool | Microsoft Power BI |
-| Data Preparation | Power Query |
-| Calculations | DAX |
-| Data Source | Fashion Sales Dataset |
-| Created By | Dhruvi Pattni |
-| Institution | Red & White Skill Education |
-
----
-
-# ✦ 04 | PROJECT OBJECTIVES
-
-The main objectives of this project are:
-
-- Analyze fashion sales performance.
-- Understand customer purchasing behavior.
+- Analyze sales performance.
+- Understand customer purchasing trends.
 - Explore product and brand performance.
-- Monitor sales and revenue trends.
-- Analyze order and delivery status.
-- Understand payment preferences.
-- Study product size preferences.
-- Identify useful business insights.
+- Monitor revenue and orders.
+- Analyze payment methods.
+- Understand delivery and return information.
+- Study fashion product sizes.
 
----
+## 🖥️ DASHBOARD PREVIEW
 
-# ✦ 05 | TECHNOLOGY STACK
+![Dashboard Page 1](images/dashboard-page-1.png)
 
-| Tools | Purpose |
+## 🛠️ TOOLS & TECHNOLOGIES
+
+| Tool | Purpose |
 |---|---|
-| Microsoft Power BI | Dashboard Creation |
-| Power Query | Data Cleaning & Transformation |
-| DAX | Calculated Measures |
+| Microsoft Power BI | Dashboard Development |
+| Power Query | Data Cleaning |
+| DAX | Calculations |
 | Excel / Dataset | Data Source |
-| Data Visualization | Visual Analysis |
+| Data Visualization | Business Analysis |
 
----
+## 📊 DATASET INFORMATION
 
-# ✦ 06 | DATASET DESCRIPTION
+The dataset includes:
 
-The project dataset includes the following fields:
-
-**Order Information**
 - Order ID
 - Order Date
 - Status
-- Delivered Date
-
-**Product Information**
-- Product Name
+- Payment Mode
 - Brand
 - SKU
-- Sizes
-
-**Customer Information**
+- Product Name
 - Gender
 - City Tier
-
-**Sales Information**
 - Selling Price
 - Discount
-- Amount
 - Net Revenue
-- Gross Merchandise Value
-
-**Payment & Returns**
-- Payment Mode
+- Delivered Date
 - Return Flag
+- Product Sizes
 
----
+## 💎 DASHBOARD FEATURES
 
-# ✦ 07 | DASHBOARD ANALYSIS
+### 01. Sales Analysis
+Sales performance and revenue analysis.
 
-### 01. SALES PERFORMANCE
+### 02. Product Analysis
+Brand, SKU, and product performance.
 
-Analyze sales information, pricing, and revenue.
+### 03. Customer Analysis
+Gender and city-tier analysis.
 
-### 02. PRODUCT PERFORMANCE
+### 04. Order Analysis
+Order status and delivery information.
 
-Explore brands, product names, and SKU information.
+### 05. Payment Analysis
+Payment mode distribution.
 
-### 03. CUSTOMER ANALYSIS
+### 06. Fashion Analysis
+Product sizes, discounts, and returns.
 
-Understand customer distribution by gender and city tier.
+## 🔄 PROJECT WORKFLOW
 
-### 04. ORDER ANALYSIS
+1. Dataset Import
+2. Data Cleaning
+3. Data Transformation
+4. DAX Calculations
+5. Visual Development
+6. Dashboard Design
+7. Business Analysis
 
-Study order status, order dates, and delivery information.
+## 📘 PROJECT DOCUMENTATION
 
-### 05. PAYMENT ANALYSIS
+**Complete Project PDF**
 
-Understand different payment methods.
+[💗 VIEW MYNTRA VISION 360 PROJECT REPORT](https://acrobat.adobe.com/id/urn:aaid:sc:ap:11332153-6423-4549-a408-0615dc7d5932)
 
-### 06. FASHION ANALYSIS
+## 🎓 LEARNING OUTCOMES
 
-Explore product sizes, discounts, and return information.
+- Power BI Dashboard Development
+- Data Cleaning and Transformation
+- DAX Calculations
+- Data Visualization
+- Business Intelligence
+- Sales Analytics
 
----
+## 👩‍💻 PROJECT CREDITS
 
-# ✦ 08 | KEY FEATURES
-
-- Interactive Power BI visuals.
-- Fashion-inspired dashboard presentation.
-- Sales and revenue analysis.
-- Product and brand analysis.
-- Customer insights.
-- Order status monitoring.
-- Payment mode analysis.
-- Product size analysis.
-- Business intelligence reporting.
-
----
-
-# ✦ 09 | PROJECT DEVELOPMENT WORKFLOW
-
-| Step | Development Process |
-|---|---|
-| 01 | Dataset Collection |
-| 02 | Data Import |
-| 03 | Data Cleaning |
-| 04 | Data Transformation |
-| 05 | DAX Calculations |
-| 06 | Dashboard Development |
-| 07 | Data Visualization |
-| 08 | Final Report Preparation |
-
----
-
-# ✦ 10 | PROJECT DOCUMENTATION
-
-### COMPLETE PROJECT REPORT
-
-📘 **MYNTRA VISION 360 – Project PDF**
-
-[**OPEN COMPLETE PROJECT DOCUMENTATION →**](https://acrobat.adobe.com/id/urn:aaid:sc:ap:11332153-6423-4549-a408-0615dc7d5932)
-
----
-
-# ✦ 11 | LEARNING OUTCOMES
-
-During this project, I gained practical knowledge of:
-
-- Power BI report development.
-- Data cleaning and transformation.
-- DAX calculations.
-- Data visualization techniques.
-- Business intelligence concepts.
-- Fashion sales analysis.
-- Dashboard design and presentation.
-
----
-
-# ✦ 12 | CONCLUSION
-
-MYNTRA VISION 360 demonstrates how fashion sales data can be transformed into meaningful business intelligence.
-
-The project provides an organized visual approach to understanding products, customers, orders, and sales performance.
-
-It represents practical learning and hands-on experience in Microsoft Power BI and data analytics.
-
----
-
-# ✦ 13 | CREATED BY
-
-### 💗 DHRUVI PATTNI
+**Created By:** Dhruvi Pattni
 
 **Institution:** Red & White Skill Education
 
-**Project:** MYNTRA VISION 360
+**Project Name:** MYNTRA VISION 360
 
 **Technology:** Microsoft Power BI
 
@@ -215,12 +126,10 @@ It represents practical learning and hands-on experience in Microsoft Power BI a
 
 <p align="center">
 
-# THANK YOU FOR VISITING!
+# 💗 THANK YOU FOR VISITING!
 
 ### MYNTRA VISION 360
 
-**TURNING FASHION DATA INTO SMART BUSINESS DECISIONS.**
-
-💗 FASHION • DATA • ANALYTICS • INSIGHTS 💗
+*Turning Fashion Data Into Smart Business Decisions.*
 
 </p>
