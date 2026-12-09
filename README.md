@@ -1,118 +1,148 @@
-💗 MYNTRA VISION 360
-### PREMIUM FASHION SALES & BUSINESS INTELLIGENCE DASHBOARD
+# 💗 MYNTRA VISION 360
 
-<p align="center">
+### FASHION SALES • CUSTOMER INSIGHTS • BUSINESS INTELLIGENCE
 
-**FASHION • DATA • TECHNOLOGY • INSIGHTS**
-
-</p>
-
-<p align="center">
-
-![Power BI](https://img.shields.io/badge/POWER_BI-DASHBOARD-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Analytics](https://img.shields.io/badge/FASHION-ANALYTICS-FF4F9A?style=for-the-badge)
-![Project](https://img.shields.io/badge/PROJECT-ORIGINAL-111111?style=for-the-badge)
-
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/MYNTRA-VISION%20360-FF2E93?style=for-the-badge](https://img.shields.io/badge/MYNTRA-VISION%20360-FF2E93?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/POWER%20BI-ANALYTICS-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/POWER%20BI-ANALYTICS-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/FASHION-INTELLIGENCE-171717?style=for-the-badge](https://img.shields.io/badge/FASHION-INTELLIGENCE-171717?style=for-the-badge)" />
+\</p>
 
 ---
 
-## ✨ ABOUT THE PROJECT
+## ✨ 01. PROJECT INTRODUCTION
 
-MYNTRA VISION 360 is a Fashion Sales and Business Intelligence Dashboard developed using Microsoft Power BI.
+**MYNTRA VISION 360** is a Fashion Sales Intelligence Dashboard developed using Microsoft Power BI.
 
-This project transforms fashion sales data into meaningful business insights through interactive visualizations and analytical reporting.
+It transforms fashion sales data into meaningful business insights through interactive visualizations and analytical reporting.
 
-## 🎯 PROJECT OBJECTIVES
+The project focuses on sales performance, customer behavior, product trends, revenue, orders, and fashion preferences.
 
-- Analyze sales performance.
+---
+
+## 🖥️ 02. DASHBOARD SHOWCASE
+
+### MAIN DASHBOARD
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/pattnidhruvi-arch/MYNTRA-VISION-360/main/images/images/dashboard-page-1.png](https://raw.githubusercontent.com/pattnidhruvi-arch/MYNTRA-VISION-360/main/images/images/dashboard-page-1.png)" width="100%" alt="MYNTRA VISION 360 Main Dashboard" /> \</p>
+
+*Main dashboard – Fashion Sales Analytics.*
+
+---
+
+## 🎯 03. PROJECT OBJECTIVES
+
+- Analyze fashion sales performance.
 - Understand customer purchasing trends.
 - Explore product and brand performance.
-- Monitor revenue and orders.
-- Analyze payment methods.
-- Understand delivery and return information.
-- Study fashion product sizes.
+- Monitor revenue and sales information.
+- Analyze order and delivery status.
+- Understand customer demographics.
+- Study product sizes and returns.
 
-## 🖥️ DASHBOARD PREVIEW
+---
 
-![Dashboard Page 1](images/dashboard-page-1.png)
+## 🛠️ 04. TOOLS & TECHNOLOGIES
 
-## 🛠️ TOOLS & TECHNOLOGIES
-
-| Tool | Purpose |
-|---|---|
+| Technology         | Purpose               |
+| ------------------ | --------------------- |
 | Microsoft Power BI | Dashboard Development |
-| Power Query | Data Cleaning |
-| DAX | Calculations |
-| Excel / Dataset | Data Source |
-| Data Visualization | Business Analysis |
+| Power Query        | Data Cleaning         |
+| DAX                | Data Calculations     |
+| Excel / Dataset    | Data Source           |
+| Data Visualization | Business Insights     |
 
-## 📊 DATASET INFORMATION
+---
 
-The dataset includes:
+## 📊 05. DATASET OVERVIEW
 
-- Order ID
-- Order Date
-- Status
-- Payment Mode
-- Brand
-- SKU
-- Product Name
-- Gender
-- City Tier
-- Selling Price
-- Discount
-- Net Revenue
-- Delivered Date
-- Return Flag
-- Product Sizes
+The dataset contains:
 
-## 💎 DASHBOARD FEATURES
+| Category  | Fields                       |
+| --------- | ---------------------------- |
+| Orders    | Order ID, Order Date, Status |
+| Products  | Brand, SKU, Product Name     |
+| Customers | Gender, City Tier            |
+| Payments  | Payment Mode                 |
+| Delivery  | Delivered Date               |
+| Pricing   | Selling Price, Discount      |
+| Revenue   | Net Revenue                  |
+| Returns   | Return Flag                  |
+| Sizes     | XS, S, M, L, XL              |
 
-### 01. Sales Analysis
-Sales performance and revenue analysis.
+---
 
-### 02. Product Analysis
+## 💎 06. KEY ANALYSIS AREAS
+
+### 01 — SALES INTELLIGENCE
+
+Sales performance, revenue, and selling price analysis.
+
+### 02 — PRODUCT INTELLIGENCE
+
 Brand, SKU, and product performance.
 
-### 03. Customer Analysis
+### 03 — CUSTOMER INTELLIGENCE
+
 Gender and city-tier analysis.
 
-### 04. Order Analysis
+### 04 — ORDER INTELLIGENCE
+
 Order status and delivery information.
 
-### 05. Payment Analysis
-Payment mode distribution.
+### 05 — PAYMENT INTELLIGENCE
 
-### 06. Fashion Analysis
+Payment mode analysis.
+
+### 06 — FASHION INTELLIGENCE
+
 Product sizes, discounts, and returns.
 
-## 🔄 PROJECT WORKFLOW
+---
+
+## ⚙️ 07. PROJECT WORKFLOW
 
 1. Dataset Import
 2. Data Cleaning
 3. Data Transformation
 4. DAX Calculations
-5. Visual Development
-6. Dashboard Design
+5. Dashboard Development
+6. Data Visualization
 7. Business Analysis
 
-## 📘 PROJECT DOCUMENTATION
+---
 
-**Complete Project PDF**
+## 🌟 08. PROJECT HIGHLIGHTS
 
-[💗 VIEW MYNTRA VISION 360 PROJECT REPORT](https://acrobat.adobe.com/id/urn:aaid:sc:ap:11332153-6423-4549-a408-0615dc7d5932)
+- Interactive Power BI dashboard.
+- Fashion-focused presentation.
+- Sales and revenue analysis.
+- Product and customer insights.
+- Order and payment analysis.
+- Business intelligence reporting.
 
-## 🎓 LEARNING OUTCOMES
+---
+
+## 📘 09. PROJECT DOCUMENTATION
+
+**Complete Project Report**
+
+[💗 VIEW MYNTRA VISION 360 PDF REPORT](https://acrobat.adobe.com/id/urn\:aaid\:sc\:ap:11332153-6423-4549-a408-0615dc7d5932)
+
+---
+
+## 🎓 10. LEARNING OUTCOMES
 
 - Power BI Dashboard Development
 - Data Cleaning and Transformation
 - DAX Calculations
 - Data Visualization
 - Business Intelligence
-- Sales Analytics
+- Fashion Sales Analysis
 
-## 👩‍💻 PROJECT CREDITS
+---
+
+## 👩‍💻 11. PROJECT CREDITS
 
 **Created By:** Dhruvi Pattni
 
@@ -124,12 +154,12 @@ Product sizes, discounts, and returns.
 
 ---
 
-<p align="center">
+\<p align="center">
 
 # 💗 THANK YOU FOR VISITING!
 
 ### MYNTRA VISION 360
 
-*Turning Fashion Data Into Smart Business Decisions.*
+**TURNING FASHION DATA INTO SMART BUSINESS DECISIONS.**
 
-</p>
+\</p>
