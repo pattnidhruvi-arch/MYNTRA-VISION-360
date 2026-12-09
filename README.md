@@ -1,10 +1,9 @@
 # 💗 MYNTRA VISION 360
 
-### THE ULTIMATE FASHION & SALES INTELLIGENCE DASHBOARD
-
-\<p align="center">   \<b>FASHION • STYLE • DATA • INNOVATION\</b> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/PROJECT-POWER%20BI-purple?style=for-the-badge](https://img.shields.io/badge/PROJECT-POWER%20BI-purple?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/DOMAIN-FASHION%20ANALYTICS-pink?style=for-the-badge](https://img.shields.io/badge/DOMAIN-FASHION%20ANALYTICS-pink?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-success?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-success?style=for-the-badge)" /> \</p>
+### THE ULTIMATE FASHION & SALES INTELLIGENCE DAS
+<p align="center">
+  <img src="dashboard-page-1.png" width="100%">
+</p>
 
 ---
 
