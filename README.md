@@ -7,7 +7,7 @@
 
 **FASHION • STYLE • DATA • INNOVATION**
 
-<img src="screenshots/01-home-page.png" width="100%" alt="MYNTRA VISION 360 Home Page"/>
+![MYNTRA VISION 360 Home Page](images/images/dashboard-page-1.png)
 
 ### ✨ THE FUTURE OF FASHION ANALYTICS ✨
 
